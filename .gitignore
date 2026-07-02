@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# Compiled Java files
+*.class
+
+# VS Code
+.vscode/
+
+# Build directories
+bin/
+
+# macOS
+.DS_Store
+
+# Logs
