@@ -173,6 +173,7 @@ mvn clean javafx:run
 ```
 Maven will automatically download the required JavaFX 23.0.1 dependencies during the first build.
 
+
 ## Future Enhancements
 
 - Integrate a relational database (MySQL/Oracle)
@@ -187,4 +188,4 @@ Maven will automatically download the required JavaFX 23.0.1 dependencies during
 
 ## Author
 
-**AK**
+**Anyuta Kumar**
